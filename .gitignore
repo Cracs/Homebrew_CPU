@@ -1,0 +1,13 @@
+# Local KiCad settings, locks and automatic backups
+*.kicad_prl
+*.lck
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-backups/
+_autosave-*
+~*
+.history/
+
+# Operating system files
+Thumbs.db
+.DS_Store
